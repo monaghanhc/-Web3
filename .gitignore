@@ -1,0 +1,15 @@
+node_modules
+.pnpm-store
+.next
+wrangler/.wrangler
+apps/api/.wrangler
+apps/web/.next
+apps/web/out
+coverage
+*.tsbuildinfo
+playwright-report
+test-results
+.env
+.env.*
+!.env.example
+.DS_Store
