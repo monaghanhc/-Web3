@@ -94,32 +94,6 @@ pnpm --filter @tier3net/api dev
 pnpm --filter @tier3net/web dev
 ```
 
-OIDC flow endpoints:
-
-- `GET /api/auth/login/:provider` (`google` or `github`)
-- `GET /api/auth/callback/:provider`
-- `GET /api/me`
-- `POST /api/logout`
-
-WebAuthn flow endpoints:
-
-- `POST /webauthn/register/options`
-- `POST /webauthn/register/verify`
-- `POST /webauthn/auth/options`
-- `POST /webauthn/auth/verify`
-
-Signed event endpoints:
-
-- `POST /events`
-- `GET /feed`
-- `GET /events/:id`
-- `POST /events/:id/report`
-
-Admin moderation endpoints:
-
-- `POST /admin/keys/revoke`
-- `POST /admin/users/ban`
-
 ## Scripts
 
 - `pnpm lint` - ESLint across repo
